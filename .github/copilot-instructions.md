@@ -2,7 +2,7 @@
 
 # Regles Locales - Perso_Book_Nils
 
-[FUNC] Source commune: `.github/copilot-instructions-commun.md`.
+[FUNC] Source commune: [copilot-instructions-commun.md](copilot-instructions-commun.md).
 [FUNC] Overlay actif: NONE (aucun `.clasp.json` ni React detecte).
 [FUNC] Compte clasp attendu: PERSO - nicobeneville@gmail.com -> `_governance/clasp-project-registry.md`.
 [FUNC] Branche: master | Hebergeur: GitHub (`https://github.com/nicolasbeneville-rgb/book-nils.git`).
