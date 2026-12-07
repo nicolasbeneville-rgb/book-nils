@@ -1,10 +1,6 @@
-<!-- NIVEAU: LOCAL | PROJET: Perso_Book_Nils | OVERLAY: NONE | SYNC: 2026-08-21 | PLAFOND: 500 -->
+# Copilot Instructions — Perso_Book_Nils
 
-# Regles Locales - Perso_Book_Nils
+Règles générales et routines GO (BONJOUR, NUIT, PUSH) : instructions personnelles (dépôt harnais-copilot). Ce fichier ne contient que les faits propres au projet.
 
-[FUNC] Source commune: [copilot-instructions-commun.md](copilot-instructions-commun.md).
-[FUNC] Overlay actif: NONE (aucun `.clasp.json` ni React detecte).
-[FUNC] Compte clasp attendu: PERSO - nicobeneville@gmail.com -> `_governance/clasp-project-registry.md`.
-[FUNC] Branche: master | Hebergeur: GitHub (`https://github.com/nicolasbeneville-rgb/book-nils.git`).
-[FUNC] Skills disponibles: `#completion-check`, `#doc-sync`.
-
+- Compte clasp attendu: PERSO - nicobeneville@gmail.com -> `_governance/clasp-project-registry.md`.
+- Branche: master | Hebergeur: GitHub (`https://github.com/nicolasbeneville-rgb/book-nils.git`).
